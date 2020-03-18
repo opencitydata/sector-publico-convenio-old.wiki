@@ -12,8 +12,8 @@
 
 ***
 ## Implementación
-[Modelo Conceptual](https://github.com/opencitydata/sector-publico-convenio/wiki/Modelo-Conceptual)
-* Ontología (OWL)
+* [Modelo Conceptual](https://github.com/opencitydata/sector-publico-convenio/wiki/Modelo-Conceptual)
+* [Ontología (OWL)](https://github.com/CiudadesAbiertas/vocab-sector-publico-agenda-municipal/tree/master/ontology)
 
 ***
 ## Mantenimiento
