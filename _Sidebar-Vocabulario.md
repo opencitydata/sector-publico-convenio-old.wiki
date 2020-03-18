@@ -8,7 +8,7 @@
 * [Historias de Usuario](https://github.com/opencitydata/sector-publico-convenio/wiki/Historias-de-Usuario)
 
 #### Requisitos
-* [Preguntas de Competencia]((https://github.com/opencitydata/sector-publico-convenio/tree/master/requirements)
+* [Preguntas de Competencia](https://github.com/opencitydata/sector-publico-convenio/tree/master/requirements)
 
 ***
 ## Implementación
