@@ -8,11 +8,11 @@
 * [Historias de Usuario](https://github.com/opencitydata/sector-publico-convenio/wiki/Historias-de-Usuario)
 
 #### Requisitos
-* Preguntas de Competencia
+* [Preguntas de Competencia]((https://github.com/opencitydata/sector-publico-convenio/tree/master/requirements)
 
 ***
 ## Implementación
-* Modelo Conceptual
+[Modelo Conceptual](https://github.com/opencitydata/sector-publico-convenio/wiki/Modelo-Conceptual)
 * Ontología (OWL)
 
 ***
