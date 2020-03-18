@@ -12,7 +12,7 @@
 
 ***
 ## Implementación
-* [Modelo Conceptual](https://github.com/opencitydata/sector-publico-convenio/wiki/Modelo-Conceptual)
+* [Modelo Conceptual](https://github.com/opencitydata/sector-publico-convenio/tree/master/OnToology/ontology/convenio.owl/documentation/resources/images)
 * [Ontología (OWL)](https://github.com/opencitydata/sector-publico-convenio/tree/master/ontology)
 
 ***
