@@ -21,3 +21,4 @@
 
 ***
 ## Glosario
+Glosario](https://github.com/opencitydata/sector-publico-convenio/tree/master/glossary)
